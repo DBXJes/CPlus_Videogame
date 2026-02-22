@@ -23,6 +23,11 @@ int main() {
             player.move({0.1f, 0.f});
         }
 
+        // Movimiento (esto sigue siendo parecido)
+        if (sf::Keyboard::isKeyPressed(sf::Keyboard::Key::A)) {
+            player.move({-0.1f, 0.f});
+        }
+
         window.clear();
         window.draw(player);
         window.display();
